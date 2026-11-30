@@ -14,16 +14,17 @@ Leia o artigo completo:
 Manasses Lopes Advogados: https://www.manasseslopes.com/post/tributacao-dividendos-altas-rendas-consulta-publica
 O Tributarista Minucioso: https://otributaristaminucioso.blogspot.com/2026/11/dividendos-retencao-nao-e-imposto-final.html
 #Tributário #Dividendos #PlanejamentoTributário #Empresas #Societário
-## Post 2: Simples Nacional em 2027
-**Empresa no Simples Nacional: o DAS de janeiro pode vir maior.**
-A Resolução CGSN nº 196/2026 adaptou o Simples à CBS e ao IBS a partir de 2027. Uma das regras vale já para dezembro de 2026:
-- Quem apura pelo regime de caixa precisa incluir na apuração de dezembro tudo o que vendeu até 31/12/2026 e ainda não recebeu.
-- O imposto não aumenta, mas chega antes. Com R$ 400 mil a receber e alíquota de 10%, são R$ 40 mil a mais no DAS que vence em janeiro.
-- Quando o cliente pagar, em 2027, não há nova tributação.
-- Vendas ao poder público passam a ser identificadas à parte.
-A Receita também anunciou um programa para não punir empresas de boa-fé que errarem na transição. O novo documento fiscal será exigido de quem vende mercadorias pelo Simples a partir de março de 2027. O programa ainda não foi publicado, e tolerância com erro de emissão não é perdão de imposto não pago.
-Levante os recebíveis agora, reserve caixa para janeiro e revise os contratos com clientes que vão querer crédito de CBS e IBS.
+## Post 2: Antidumping e contratos de fornecimento
+**Antidumping não é tributo. Sua cláusula de reajuste sabe disso?**
+Em 26/11, o Gecex aprovou antidumping definitivo, por cinco anos, sobre laminados planos a quente da China e folhas metálicas da Alemanha, dos Países Baixos e do Japão, além de antidumping provisório sobre tubos de aço sem costura da Malásia e da Tailândia. Também reduziu o imposto de importação de insumos como lúpulo, cabos de alumínio e tecidos para airbag.
+O ponto que pouca gente percebe:
+- A Lei nº 9.019/1995 manda cobrar o antidumping independentemente dos tributos. Ele não é imposto, taxa ou contribuição.
+- A cláusula "alterações de tributos serão repassadas ao preço" pode não alcançar esse custo.
+- Revisão por onerosidade excessiva exige fato imprevisível. Investigação antidumping é pública e dura meses.
+- Redução de imposto de importação só chega ao comprador se o contrato previr repasse simétrico.
+- Antidumping não gera crédito de ICMS, IBS ou CBS. Vira custo.
+Dezembro é mês de renovar contratos de fornecimento para 2027. Revise a definição de encargos, a simetria do repasse, a carga em trânsito e o Incoterm.
 Leia o artigo completo:
-Manasses Lopes Advogados: https://www.manasseslopes.com/post/simples-nacional-2027-resolucao-cgsn-196
-O Tributarista Minucioso: https://otributaristaminucioso.blogspot.com/2026/11/simples-nacional-das-janeiro-resolucao-cgsn-196.html
-#SimplesNacional #ReformaTributária #CBS #IBS #PequenasEmpresas
+Manasses Lopes Advogados: https://www.manasseslopes.com/post/antidumping-clausula-tributos-contrato
+O Tributarista Minucioso: https://otributaristaminucioso.blogspot.com/2026/11/antidumping-nao-e-tributo-contrato.html
+#ComércioExterior #Antidumping #Contratos #Indústria #DireitoEmpresarial
