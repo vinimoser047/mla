@@ -1,0 +1,49 @@
+# Execução encerrada, dívida viva: o que a desistência em massa da PGFN não resolve
+@Por Vinícius Moser | 5 de dezembro de 2026
+A PGFN anunciou ontem (4/12) a desistência de cerca de 145 mil execuções fiscais que ainda tramitam na Justiça Estadual, somando R$ 135 bilhões, com tempo médio de 18 anos de tramitação. A base é a Portaria PGFN/MF nº 3.546, de 1º de dezembro de 2026.
+A manchete é atraente, e o risco de leitura apressada também. Desistir da execução não é extinguir o crédito tributário. São coisas diferentes, com efeitos diferentes, e a distância entre elas é onde mora o problema do contribuinte.
+## O caso em poucas linhas
+- Até a Lei nº 13.043/2014, a União podia executar seus créditos na Justiça Estadual quando a comarca do devedor não tinha vara federal (competência delegada).
+- A lei revogou essa competência, mas o art. 75 preservou na Justiça Estadual as execuções já ajuizadas. São os chamados processos residuais.
+- A Portaria PGFN/MF nº 3.546/2026 autoriza a desistência desses processos, inclusive com débito garantido, parcelado ou suspenso, desde que o encerramento não gere custos às partes.
+- Ficam de fora as execuções com perspectiva de recuperação: garantia útil, depósito judicial vinculado ou inclusão em ações especiais de cobrança.
+- A PGFN afirma expressamente: não há perdão. A cobrança segue por protesto, negativação e negociação.
+## Desistir da ação não é cancelar a inscrição
+O art. 26 da Lei de Execuções Fiscais (LEF) trata do cancelamento da inscrição antes da decisão de primeira instância: a execução é extinta sem ônus para as partes. Não é o que acontece aqui.
+Na desistência em massa, a Fazenda abre mão do processo, não do crédito. A execução é extinta sem resolução de mérito (art. 485, VIII, do CPC, aplicado subsidiariamente), e a Certidão de Dívida Ativa continua válida e exigível.
+|Instituto|Efeito sobre o processo|Efeito sobre o crédito|
+|Cancelamento da inscrição (art. 26 da LEF)|Extinção|Deixa de existir na dívida ativa|
+|Desistência da execução (Portaria 3.546/2026)|Extinção|Permanece inscrito e exigível|
+|Prescrição (art. 156, V, do CTN)|Extinção com mérito|Extinto|
+A terceira linha é a que interessa ao contribuinte.
+## Dezoito anos de processo costumam esconder uma prescrição
+Execução que tramita há 18 anos sem recuperar o crédito, em regra, passou pelo roteiro do art. 40 da LEF:
+1. Não localizado o devedor ou bens penhoráveis, o processo é suspenso por um ano.
+2. Findo o ano, o processo é arquivado e começa a correr o prazo de cinco anos.
+3. Decorrido o prazo sem medida útil da Fazenda, consuma-se a prescrição intercorrente, que o juiz pode reconhecer de ofício após ouvir a Fazenda (art. 40, § 4º).
+A Súmula 314 do STJ resume a sequência. No julgamento do REsp 1.340.553/RS (Temas 566 a 571), o STJ firmou três pontos decisivos:
+- o prazo de suspensão de um ano começa automaticamente quando a Fazenda toma ciência da não localização do devedor ou de bens, sem necessidade de despacho;
+- findo esse ano, o prazo prescricional também corre automaticamente;
+- só a efetiva constrição de bens ou a citação interrompem a contagem. Petições de diligência sem resultado não interrompem.
+O STF, no Tema 390 (RE 636.562), validou o art. 40 da LEF e o prazo de um ano de suspensão seguido de cinco de prescrição.
+## Por que o contribuinte não deve esperar
+Se a execução for simplesmente extinta por desistência, a prescrição intercorrente que já tinha se consumado não será declarada naquele processo. O débito continua no sistema da PGFN como exigível, bloqueando a certidão e servindo de base para protesto, que o STF considerou constitucional na ADI 5.135.
+Tem um detalhe a mais. No direito tributário, a prescrição **extingue o próprio crédito** (art. 156, V, do CTN), e não apenas a pretensão, como no direito civil. Por isso, quem paga débito tributário prescrito tem direito à restituição. Mas a experiência mostra que é muito mais simples não pagar do que tentar reaver o valor depois.
+## Os caminhos possíveis
+### Antes da extinção
+Se o processo ainda não foi extinto, o contribuinte pode peticionar nos autos pedindo o reconhecimento da prescrição intercorrente. Com isso, a extinção ocorre com resolução de mérito e o crédito desaparece junto. É o melhor cenário, mas depende de agir rápido.
+### Depois da extinção
+A PGFN indicou o portal Regularize para pedidos de cancelamento de dívida prescrita. O instrumento adequado é o Pedido de Revisão de Dívida Inscrita (PRDI), que admite a alegação de prescrição. O pedido deve vir instruído com a cópia integral do andamento processual, para demonstrar as datas de ciência, suspensão e arquivamento.
+Se a PGFN indeferir, resta a ação anulatória ou declaratória de inexistência do crédito na Justiça Federal.
+### Se o crédito não prescreveu
+Com a extinção, a ação interrompida deixa de existir e o prazo prescricional interrompido pela citação volta a correr. A partir de quando, porém, é discutível: da data do ato interruptivo ou do último ato do processo extinto. Até que a jurisprudência se firme sobre esse caso específico, o contribuinte deve calcular os dois cenários.
+## O que ficou para trás no processo
+Três pontos práticos que a desistência não resolve sozinha:
+- **Penhora e averbações:** com a extinção, a constrição perde o fundamento, mas a baixa na matrícula, no Detran ou no sistema bancário depende de ordem judicial. Peça.
+- **Seguro-garantia e fiança:** a apólice continua gerando custo até ser liberada. Antes de cancelar, verifique se a garantia era a base da certidão positiva com efeitos de negativa.
+- **Corresponsáveis:** se sócios ou administradores foram incluídos na CDA, a extinção da execução não exclui o nome deles da inscrição.
+## Sucumbência
+A portaria limita a desistência aos casos que não gerem custos às partes. Se houver embargos ou exceção de pré-executividade, lembre que a Súmula 153 do STJ estabelece que a desistência após os embargos não exime a Fazenda dos encargos da sucumbência. A tendência, portanto, é que esses casos fiquem fora da desistência automática ou exijam análise individual.
+## Conclusão
+A Portaria 3.546/2026 limpa o acervo do Judiciário e da PGFN. Não limpa o cadastro do contribuinte. Quem tem execução federal antiga na Justiça Estadual deve tratar a notícia como prazo, e não como alívio: conferir a prescrição, pedir o cancelamento do que prescreveu, liberar as garantias e negociar o restante antes que ele vire protesto.
+*Este artigo tem finalidade informativa e não constitui parecer sobre caso concreto.*

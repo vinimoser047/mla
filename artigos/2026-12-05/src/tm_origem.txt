@@ -1,0 +1,44 @@
+# Origem declarada não é origem provada: a Portaria SECEX nº 553/2026 e o risco que fica com o importador
+@Por Vinícius Moser | 5 de dezembro de 2026
+A SECEX publicou em 2 de dezembro a Portaria nº 553/2026, que atualiza o procedimento de verificação de origem não preferencial e revoga, para os novos casos, a disciplina da Portaria SECEX nº 87/2021. A norma entrou em vigor na data da publicação.
+Parece assunto de nicho. Não é. A verificação de origem é o principal instrumento contra a circunvenção de medidas antidumping, e a estatística divulgada pelo MDIC é eloquente: de 146 procedimentos concluídos entre 2011 e julho de 2026, 106 terminaram com a origem declarada desqualificada. São 72,6%.
+## O caso em poucas linhas
+- Base legal: Lei nº 12.546/2011, que disciplina as regras de origem não preferencial e o procedimento de verificação.
+- Finalidade: apurar o país de origem real de produtos sujeitos a medidas de defesa comercial.
+- Consequência da desqualificação: a mercadoria passa a ser tratada como originária do país sujeito à medida, e o direito antidumping incide.
+- A nova portaria não muda a finalidade nem os critérios de origem. Muda prazos e regras de procedimento.
+## Primeiro, o conceito: o que é origem não preferencial
+Origem preferencial é a que dá direito a benefício tarifário em acordo comercial (Mercosul, ALADI, o acordo provisório Mercosul-União Europeia). Origem não preferencial é a origem "comum", usada para aplicar medidas como antidumping, direitos compensatórios e salvaguardas.
+Pela Lei nº 12.546/2011, o país de origem é:
+1. aquele onde a mercadoria foi **totalmente obtida**; ou
+2. quando resultar de materiais de mais de um país, aquele onde recebeu a **última transformação substancial**, em regra caracterizada pela mudança de posição tarifária no Sistema Harmonizado.
+A lei também afasta a origem quando a operação no terceiro país se resume a etapas mínimas, como acondicionamento, montagem simples, mistura ou fracionamento. É exatamente o roteiro típico da triangulação: o produto chega quase pronto, recebe uma etapa cosmética e sai com certificado novo.
+## O que a Portaria nº 553/2026 alterou
+|Ponto|Portaria 87/2021|Portaria 553/2026|
+|Nova denúncia do mesmo produto e origem após arquivamento|6 meses|12 meses|
+|Pedido de revisão do resultado|até 6 meses da publicação|até 12 meses da publicação|
+|Prorrogação do prazo de 150 dias|até 30 dias|até 60 dias|
+|Presunção de ciência de comunicação eletrônica|3 dias|7 dias|
+|Relatório da verificação in loco|15 dias|15 dias + 10 se mais de uma empresa, prorrogável|
+Regra de transição: procedimentos abertos antes da nova portaria seguem a Portaria 87/2021, preservados os atos já praticados.
+## Três leituras minuciosas
+### 1. A presunção de ciência de 7 dias favorece o produtor, mas não perdoa o silêncio
+O alargamento de 3 para 7 dias reconhece a realidade de questionários enviados a empresas em outro fuso, idioma e sistema jurídico. Mas é uma presunção: passado o prazo, considera-se recebida a comunicação, tenha o produtor lido ou não. O prazo de resposta ao questionário corre daí.
+A desqualificação por falta de resposta ou por resposta insuficiente é, na prática, uma das causas mais frequentes. Sem resposta adequada, a SECEX tende a concluir com base nos elementos disponíveis, que costumam ser os trazidos pela indústria doméstica na denúncia.
+### 2. O prazo de 12 meses corta dos dois lados
+Dobrar o prazo para nova denúncia dá estabilidade ao produtor que teve a origem confirmada. Dobrar o prazo para revisão dá mais tempo ao produtor desqualificado para reorganizar a produção e provar a mudança. E a nova regra que admite outro pedido a qualquer tempo, com fato novo, impede que uma desqualificação antiga se torne perpétua quando o produtor realmente passou a fabricar no país declarado.
+### 3. O procedimento pode chegar a 210 dias
+Com 150 dias mais 60 de prorrogação, o importador pode ficar sete meses com licenças sob análise. Em cadeias de suprimento com estoque mínimo, esse é o risco que mais pesa, mais até do que o próprio antidumping.
+## Quem suporta o custo
+O procedimento é dirigido ao produtor e ao exportador estrangeiros, mas o direito antidumping é exigido na importação. O importador é o sujeito que paga, ainda que tenha comprado de boa-fé, com certificado de origem regular emitido no país exportador.
+O certificado de origem do país exportador não vincula a SECEX. Ele é ponto de partida da prova, e não a prova.
+Daí a importância de duas providências fora do procedimento administrativo:
+- **contratual:** cláusula de declaração e garantia de origem, dever de cooperação com a SECEX, reembolso do antidumping e custos logísticos, direito de suspender embarques;
+- **documental:** dossiê do processo produtivo no país de origem, notas de compra de insumos, fluxograma de produção e classificação fiscal de insumos e produto final, para demonstrar o salto de posição tarifária.
+## Exemplo
+Uma indústria brasileira compra um insumo químico que, originário de determinado país asiático, está sujeito a antidumping. O fornecedor passa a embarcar de um país vizinho, onde o insumo é diluído e reembalado.
+Diluição e reembalagem, em regra, não alteram a posição tarifária e tendem a ser tratadas como operações mínimas. Aberta a verificação, a desqualificação é provável. O antidumping passa a ser exigido nas importações seguintes, e o importador precisa decidir, com o procedimento em curso, se mantém os pedidos.
+Se o contrato previr reembolso e suspensão, a decisão é comercial. Se não previr, é um prejuízo.
+## Conclusão
+A Portaria SECEX nº 553/2026 é, no essencial, uma calibragem de prazos. Mas lida com um instrumento que desqualifica a origem declarada em quase três de cada quatro casos. Para quem importa produto sujeito a defesa comercial, a pergunta certa não é "de onde o produto foi embarcado", e sim "onde ele foi transformado, e consigo provar isso?".
+*Este artigo tem finalidade informativa e não constitui parecer sobre caso concreto.*

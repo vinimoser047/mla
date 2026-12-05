@@ -1,0 +1,55 @@
+# PGFN desiste de 145 mil execuções fiscais: sua empresa ficou livre da dívida?
+@Manassés Lopes Advogados | Tributário | 5 de dezembro de 2026
+A Procuradoria-Geral da Fazenda Nacional (PGFN) anunciou nesta sexta-feira (4/12) que vai encerrar cerca de 145 mil execuções fiscais da União que ainda tramitam na Justiça Estadual. Os processos somam aproximadamente R$ 135 bilhões e estão abertos, em média, há 18 anos.
+Para muitas empresas, a notícia vai chegar como uma intimação de extinção do processo. A reação natural é achar que a dívida acabou. **Não acabou.** A própria PGFN deixou claro que não se trata de perdão: o débito continua inscrito em dívida ativa e pode ser cobrado por protesto, negativação e negociação.
+Este artigo explica o que muda, o que não muda e o que fazer se a sua empresa estiver entre os executados.
+## O que foi publicado
+A Portaria PGFN/MF nº 3.546, de 1º de dezembro de 2026, regulamenta a desistência das chamadas execuções fiscais residuais da competência delegada.
+Até 2014, a União podia cobrar seus créditos na Justiça Estadual quando a comarca do devedor não tinha vara federal. A Lei nº 13.043/2014 acabou com essa possibilidade, mas manteve na Justiça Estadual os processos que já estavam em andamento (art. 75). São esses processos antigos que agora serão encerrados.
+## Quais processos serão encerrados
+- **Entram:** execuções residuais na Justiça Estadual, inclusive de débitos garantidos, parcelados ou suspensos, desde que o encerramento não gere custos para as partes.
+- **Ficam de fora:** processos com perspectiva real de recuperação, como os que têm garantia útil, depósito judicial vinculado ou que integram ações especiais de cobrança.
+- **Comunicação:** a PGFN passa a se comunicar com os tribunais estaduais apenas pelo Domicílio Judicial Eletrônico.
+## O que muda para a empresa e o que não muda
+|Situação|Depois da desistência|
+|Débito inscrito em dívida ativa|Continua existindo|
+|Certidão negativa (CND)|Continua bloqueada, salvo se o débito estiver suspenso ou garantido em outro meio|
+|Protesto da CDA e inclusão em cadastros de inadimplentes|Continuam possíveis|
+|Penhora feita no processo|Deve ser levantada com a extinção|
+|Seguro-garantia ou fiança apresentados no processo|Podem ser cancelados, após a extinção|
+|Débito já prescrito|Pode ter o cancelamento pedido à PGFN|
+> O processo acaba. A dívida, não. O que muda é o caminho que a Fazenda vai usar para cobrá-la.
+## O ponto que poucos vão perceber: a prescrição
+Uma execução parada há 18 anos raramente é só uma execução lenta. Em muitos casos, o débito já está prescrito.
+Pela Lei de Execuções Fiscais (art. 40), quando o devedor ou seus bens não são encontrados, o processo fica suspenso por um ano e, depois, arquivado. Passados cinco anos do arquivamento sem que a Fazenda encontre bens, ocorre a **prescrição intercorrente**. O STJ definiu que essa contagem começa automaticamente, sem depender de despacho do juiz (REsp 1.340.553/RS, Temas 566 a 571).
+Se o crédito estiver prescrito, a empresa não deve se limitar a comemorar a extinção do processo. Deve pedir o **cancelamento da inscrição** em dívida ativa. A PGFN informou que o pedido pode ser feito pelo portal Regularize. Sem esse pedido, o débito prescrito pode continuar impedindo a CND e servir de base para protesto.
+## Exemplo prático
+Uma indústria do interior de Santa Catarina foi executada em 2008 na comarca local por débitos de IPI. Na época, ofereceu um imóvel à penhora, que ficou averbado na matrícula. O processo está parado desde 2012.
+Com a desistência da PGFN:
+1. O processo será extinto, mas o débito continua inscrito.
+2. A empresa deve pedir ao juízo o levantamento da penhora e a baixa da averbação na matrícula. Caso contrário, o imóvel continua com restrição na hora de vender ou dar em garantia.
+3. Como o processo ficou sem andamento útil por mais de seis anos, há forte indício de prescrição intercorrente. A empresa pede o cancelamento da inscrição no Regularize, com cópia do andamento processual.
+4. Se a PGFN negar, o tema pode ser levado ao Judiciário.
+Resultado possível: imóvel liberado, débito cancelado e CND regularizada. Sem agir, o mesmo débito poderia aparecer em um protesto meses depois.
+## Atenção às garantias
+Se o débito foi garantido por seguro-garantia ou carta de fiança, a empresa continua pagando prêmio ou comissão enquanto a apólice estiver ativa. Com a extinção do processo, vale pedir a liberação da garantia e cancelar o contrato com a seguradora ou o banco.
+Só não faça isso antes de confirmar como o débito ficará na certidão. Se a garantia era o que permitia emitir a certidão positiva com efeitos de negativa, retirá-la sem outra solução pode bloquear a CND e travar licitações, financiamentos e operações societárias.
+## O que fazer agora
+1. **Levante os processos:** peça ao seu advogado ou contador uma lista das execuções fiscais federais da empresa na Justiça Estadual.
+2. **Monitore as intimações:** a extinção vai chegar pelo processo. Garanta que alguém acompanhe.
+3. **Verifique a prescrição:** confira datas de inscrição, citação, suspensão e arquivamento.
+4. **Peça o cancelamento** dos débitos prescritos no Regularize.
+5. **Libere as garantias:** penhoras, averbações, seguros e fianças.
+6. **Negocie o que não prescreveu:** se o débito é exigível, avalie a transação tributária antes que ele vá a protesto.
+## Perguntas frequentes
+### A extinção do processo zera a dívida?
+Não. A desistência encerra só a ação judicial. O débito continua inscrito em dívida ativa.
+### Vou pagar honorários ou custas?
+Pela portaria, a desistência só alcança os casos em que o encerramento não gere custos para as partes. Se a empresa apresentou embargos, vale conferir a decisão: segundo a Súmula 153 do STJ, a desistência após os embargos não isenta a Fazenda da sucumbência.
+### A PGFN pode cobrar de novo na Justiça?
+Enquanto não houver prescrição, pode cobrar pelos meios extrajudiciais e, em tese, ajuizar nova execução na Justiça Federal. Por isso é importante verificar se o crédito já prescreveu.
+### Meu sócio foi incluído na execução. E agora?
+A extinção do processo encerra a cobrança judicial contra ele, mas a eventual corresponsabilidade pode continuar registrada na inscrição. Vale pedir a revisão também nesse ponto.
+## Conclusão
+A desistência é uma medida de gestão da PGFN, não um benefício fiscal. Para a empresa, porém, é uma oportunidade de revisar passivos antigos, liberar bens e garantias e cancelar débitos prescritos que continuam no cadastro. Quem não fizer nada pode trocar uma execução esquecida por um protesto ativo.
+*Este artigo tem caráter informativo e não substitui a análise do caso concreto.*
