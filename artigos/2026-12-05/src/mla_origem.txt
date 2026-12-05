@@ -1,0 +1,44 @@
+# Importa de fornecedor que "mudou de país"? A nova portaria da SECEX sobre origem não preferencial e o que seu contrato precisa prever
+@Manassés Lopes Advogados | Comércio Exterior e Contratos | 5 de dezembro de 2026
+Quando o Brasil aplica direito antidumping sobre um produto de determinado país, é comum que as importações daquele produto passem a chegar "de outro lugar". Às vezes a produção realmente mudou. Às vezes a mercadoria só passou por uma etapa simples em um terceiro país para trocar o certificado.
+Para separar uma situação da outra, existe o procedimento de verificação de origem não preferencial, conduzido pela Secretaria de Comércio Exterior (SECEX). Em 2 de dezembro de 2026, a SECEX publicou a **Portaria nº 553**, que atualiza esse procedimento e já está em vigor.
+Os números mostram por que o tema importa ao importador: entre 2011 e julho de 2026, a SECEX concluiu 146 verificações. Em **106 delas (72,6%)** a origem declarada foi desqualificada, e o direito antidumping passou a incidir sobre os produtos.
+## O que é a verificação de origem não preferencial
+É o procedimento, previsto na Lei nº 12.546/2011, que apura o país de origem real de um produto importado sujeito a medidas de defesa comercial. A origem não é o país de onde a mercadoria foi embarcada. É o país onde ela foi totalmente obtida ou onde recebeu a última transformação substancial.
+Se a SECEX concluir que a origem declarada não se confirma, as consequências são diretas:
+- a licença de importação pode ser indeferida;
+- o produto passa a ser tratado como originário do país sujeito à medida, com cobrança do direito antidumping;
+- o importador arca com o custo, ainda que tenha comprado de boa-fé.
+## O que mudou com a Portaria SECEX nº 553/2026
+|Ponto|Antes (Portaria 87/2021)|Agora (Portaria 553/2026)|
+|Nova denúncia sobre o mesmo produto e origem após arquivamento|6 meses|12 meses|
+|Prazo para pedir revisão do resultado|6 meses|12 meses|
+|Prorrogação do prazo final de 150 dias|Até 30 dias|Até 60 dias|
+|Presunção de ciência de comunicações eletrônicas|3 dias|7 dias|
+|Relatório de verificação in loco|15 dias|15 dias, mais 10 se houver mais de uma empresa, prorrogável|
+Além disso, a portaria passa a admitir, a qualquer tempo, novo pedido de revisão sobre o mesmo produto e a mesma empresa depois de um indeferimento, desde que fundado em fato novo ou circunstância excepcional. Os procedimentos iniciados antes da nova portaria continuam regidos pela Portaria 87/2021.
+## O que isso significa na prática
+- **Menos denúncias repetidas, mas resultados mais estáveis:** arquivada uma denúncia, a indústria doméstica precisa esperar 12 meses para insistir. Em compensação, o exportador que perdeu também espera mais para pedir revisão.
+- **Processos podem ficar mais longos:** com prorrogação de até 60 dias, o procedimento pode chegar a 210 dias. Durante esse período, as licenças de importação do produto investigado ficam sob análise.
+- **Uma segunda chance:** o produtor que teve a origem desqualificada e o pedido de revisão indeferido pode insistir a qualquer tempo, se demonstrar fato novo, como uma nova linha de produção no país.
+## O ponto que costuma ser esquecido: o contrato
+A verificação é dirigida ao produtor estrangeiro, mas quem paga a conta é o importador brasileiro. Na maioria dos casos que vemos, o contrato de fornecimento não diz nada sobre isso. Algumas cláusulas fazem diferença:
+1. **Declaração de origem com garantia:** o fornecedor declara o país de origem e os processos produtivos realizados lá, e responde pela veracidade.
+2. **Dever de cooperação:** o fornecedor se obriga a responder questionários da SECEX no prazo e a receber a verificação in loco. A falta de resposta do produtor é uma das causas mais comuns de desqualificação.
+3. **Repartição do custo do antidumping:** se a origem for desqualificada, o fornecedor reembolsa o direito antidumping e os custos de armazenagem e demurrage.
+4. **Direito de suspender pedidos:** aberta a verificação, o importador pode suspender novos embarques sem multa contratual.
+5. **Rastreabilidade documental:** o fornecedor mantém por prazo determinado as notas de compra de insumos, registros de produção e laudos que comprovem a transformação substancial.
+> Quem compra de um país para "fugir" de um antidumping assume o risco da origem. O contrato é o único lugar onde esse risco pode ser dividido com o fornecedor.
+## Exemplo prático
+Uma distribuidora de Joinville importa um produto metalúrgico que, há dois anos, passou a sofrer antidumping quando originário da China. O fornecedor passou a embarcar a partir de um país do Sudeste Asiático, com certificado de origem local.
+A indústria nacional apresenta denúncia. A SECEX envia questionário ao produtor estrangeiro, que demora a responder. Com a nova regra, o prazo de presunção de ciência é de 7 dias da comunicação eletrônica, e o prazo para resposta corre a partir daí.
+Se a origem for desqualificada, as importações seguintes pagam o antidumping. Com as cláusulas acima, a distribuidora pode exigir o reembolso e suspender pedidos. Sem elas, absorve o custo e ainda tem estoque contratado a preço que deixou de fazer sentido.
+## Checklist para o importador
+1. Liste os produtos importados que estão sujeitos a antidumping, ou que têm similar sujeito, em qualquer origem.
+2. Verifique se algum fornecedor mudou de país de embarque ou de origem depois da aplicação da medida.
+3. Peça ao fornecedor a descrição do processo produtivo realizado no país de origem declarado.
+4. Revise os contratos de fornecimento e inclua as cláusulas de origem, cooperação e reembolso.
+5. Defina quem acompanha as comunicações eletrônicas da SECEX e do Portal Único.
+## Conclusão
+A Portaria SECEX nº 553/2026 não muda a finalidade da verificação de origem, mas mexe em prazos que afetam diretamente a previsibilidade do importador. Com taxa de desqualificação acima de 70%, o risco de origem já não é detalhe operacional: é tema de contrato e de planejamento de compras.
+*Este artigo tem caráter informativo e não substitui a análise do caso concreto.*
