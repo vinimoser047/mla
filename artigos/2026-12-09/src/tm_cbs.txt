@@ -1,0 +1,46 @@
+# CBS de 10,5%: as minúcias por trás dos 0,8 ponto que a CAE tirou do cálculo do TCU
+@O Tributarista Minucioso · 9 de dezembro de 2026
+Nesta quarta-feira (9/12), a Comissão de Assuntos Econômicos (CAE) do Senado aprovou, por unanimidade, o parecer do senador Eduardo Braga (MDB-AM) que fixa em **10,5%** a alíquota de referência da CBS para 2027. O Tribunal de Contas da União (TCU) havia calculado 11,3468%, arredondado para 11,3%.
+O projeto de resolução segue em regime de urgência para o Plenário. Por ser resolução do Senado, não passa pela Câmara nem vai à sanção presidencial.
+A manchete fala de 0,8 ponto percentual a menos. Vamos às minúcias: de onde saiu essa diferença, o que mais mudou no parecer e o que os números significam no preço.
+## O calendário
+- **15 de dezembro:** prazo para o Senado fixar a alíquota de referência por resolução.
+- **22 de dezembro:** se a resolução não for aprovada até essa data, vale provisoriamente o percentual calculado pelo TCU, de 11,3%.
+- **1º de janeiro de 2027:** a CBS passa a ser cobrada para valer, e o PIS e a Cofins são extintos.
+Até a publicação da resolução, portanto, os dois números continuam na mesa.
+## De onde saíram os 0,8 ponto
+A alíquota de referência é calibrada pelo princípio da neutralidade: a CBS deve arrecadar, em proporção do PIB, o mesmo que PIS, Cofins e IPI arrecadavam. O cálculo parte da arrecadação a preservar e a divide pela base que efetivamente vai pagar o tributo.
+A divergência central está no **hiato de conformidade**, a parcela da arrecadação teórica que se perde por sonegação, inadimplência e erro.
+|Premissa|TCU|Parecer aprovado na CAE|
+|Hiato de conformidade|15,9%|12,5%|
+|Alíquota de referência|11,3468% (11,3%)|10,4859% (10,5%)|
+|Redutor nas compras públicas|44,16%|39,7%|
+O relator sustenta que o split payment, em que o tributo é recolhido na liquidação financeira, e o fato de o crédito do comprador depender do pagamento pelo fornecedor reduzirão a evasão mais do que o TCU estimou. Braga também alterou os anos-base do cálculo. Segundo o relator e a Fazenda, a mudança não altera os benefícios aprovados pelo Congresso nem a previsão de R$ 636,8 bilhões de arrecadação no PLOA 2027.
+> Minúcia: menos hiato não é menos tributo. É uma aposta de que mais gente vai pagar. Se a aposta não se confirmar, a correção virá nos cálculos dos anos seguintes.
+## O redutor das compras governamentais
+A Constituição, com a Emenda nº 132/2023, determinou que a arrecadação sobre as compras da própria administração pública fique com o ente comprador. Para isso, a LC nº 214/2025 prevê um redutor sobre a alíquota nas aquisições da administração direta, autarquias e fundações públicas, inclusive importações.
+O parecer fixou esse redutor em 39,7% para 2027, contra 44,16% do TCU, observadas as exceções do parágrafo único do art. 472 da LC 214/2025. Para quem vende ao governo, o redutor menor significa uma CBS um pouco maior na nota para o mesmo contrato. Nas licitações, é parâmetro a acompanhar.
+## Por fora não é por dentro: a comparação correta
+A CBS é calculada **por fora**: a alíquota incide sobre o valor da operação sem o próprio tributo. O PIS e a Cofins não cumulativos, de 9,25% no total, eram calculados **por dentro**: o tributo integrava a própria base.
+Para comparar, é preciso converter:
+|Tributo|Alíquota nominal|Equivalente por dentro|Equivalente por fora|
+|PIS/Cofins não cumulativos|9,25% (por dentro)|9,25%|10,19%|
+|CBS (CAE)|10,5% (por fora)|9,50%|10,5%|
+|CBS (TCU)|11,3% (por fora)|10,15%|11,3%|
+As conversões seguem as fórmulas t/(1+t) e t/(1−t). Ignoram, para simplificar, as exclusões de base, como a do ICMS (Tema 69 do STF).
+Em uma venda de R$ 1.000,00 sem tributo, a CBS fica em **R$ 105,00** com a alíquota da CAE e em **R$ 113,00** com a do TCU. Em um contrato de R$ 5 milhões por ano, a diferença é de R$ 40 mil.
+## Os regimes de redução seguem a referência
+As reduções da LC 214/2025 são percentuais sobre a alíquota de referência. Então o número final se propaga:
+|Regime|Com 10,5%|Com 11,3%|
+|Redução de 30% (profissões regulamentadas)|7,35%|7,91%|
+|Redução de 60% (saúde, educação, alimentos, insumos agropecuários e outros)|4,2%|4,52%|
+Há ainda um ajuste transitório. A Emenda nº 132/2023 prevê que, em 2027 e 2028, a CBS seja reduzida em 0,1 ponto percentual enquanto o IBS é cobrado a 0,1%. Por isso, parte da imprensa já fala em uma CBS efetiva de 10,4% em 2027. O número final dependerá do texto publicado e da regulamentação.
+## O que fazer até a resolução
+1. **Parametrize as duas alíquotas:** ERP, tabelas e simulações precisam rodar com 10,5% e com 11,3% até a publicação.
+2. **Leia o contrato antes de reprecificar:** cláusula de "tributos incluídos" e cláusula de reequilíbrio tributário levam a respostas diferentes para o mesmo aumento ou redução.
+3. **Revise propostas para o setor público:** o redutor de 39,7% muda o valor da CBS destacada.
+4. **Confira o regime de cada item:** a diferença entre a alíquota cheia e a reduzida pesa mais que os 0,8 ponto.
+5. **Acompanhe o Plenário:** se a votação escorregar para depois de 22 de dezembro, o percentual do TCU vale provisoriamente a partir de janeiro.
+## Conclusão
+Os 10,5% são uma vitória de premissa, não de base de cálculo. O Senado não mexeu em benefícios nem ampliou a base: apostou que a arrecadação vai melhorar com split payment e crédito condicionado ao pagamento. Para o empresário, a lição prática é outra: entre 10,5% e 11,3%, a diferença real está na forma de cálculo, no regime de cada produto e no que o contrato diz sobre quem absorve a variação.
+*Este artigo tem caráter informativo e não substitui a análise do caso concreto. Os números do parecer devem ser conferidos no texto da resolução publicada.*

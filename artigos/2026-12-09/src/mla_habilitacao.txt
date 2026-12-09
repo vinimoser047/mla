@@ -1,0 +1,57 @@
+# Sua empresa usa Reidi, Reporto ou Recap? A IN RFB nº 2.352/2026 mudou a forma de obter e de perder o benefício fiscal
+@Manassés Lopes Advogados | Tributário e Contratos | 9 de dezembro de 2026
+Benefício fiscal federal sempre teve dois problemas para o empresário: conseguir a habilitação e mantê-la. Cada regime tinha seu próprio rito, espalhado em instruções normativas diferentes, com prazos e exigências que variavam sem muita lógica.
+Em 4 de dezembro de 2026, a Receita Federal publicou, em edição extra do Diário Oficial, a **Instrução Normativa RFB nº 2.352**, assinada em 23 de novembro. Ela cria regras gerais para habilitação, coabilitação, concessão, reconhecimento e opção em regimes especiais de tributação, benefícios fiscais e créditos financeiros administrados pelo órgão. A norma já está em vigor e vale também para regimes que venham a ser criados por lei, como os da Reforma Tributária.
+A padronização é bem-vinda. Mas ela vem acompanhada de uma mudança que pode pegar empresas desprevenidas: a Receita deixou de conceder habilitação provisória quando não responde no prazo.
+## O que a nova instrução normativa organiza
+A IN 2.352 reúne em um só ato o rito que antes estava fragmentado. Os pontos centrais são:
+- **Pedido digital:** feito por formulário específico no site da Receita. O processo digital fica reservado para regimes sem formulário próprio.
+- **Análise manual ou automática:** a Receita decide o caminho com base em critérios de gerenciamento de risco.
+- **Menos papel:** documentos que a administração já tem em seus sistemas não precisam ser apresentados.
+- **Presunção de boa-fé:** declarações e compromissos do contribuinte são presumidos verdadeiros, sem prejuízo de fiscalização posterior.
+- **Prioridade para quem está em programas de conformidade**, como o Confia e o Sintonia, ressalvadas as prioridades legais.
+## Os requisitos gerais para entrar e para continuar
+Todo pedido passa a exigir, como regra:
+1. regularidade cadastral no CNPJ;
+2. adesão ao Domicílio Tributário Eletrônico (DTE);
+3. regularidade fiscal perante a Fazenda Nacional e o FGTS;
+4. ausência de registros ativos no Cadin;
+5. ausência de sanções que impeçam o recebimento de benefícios fiscais ou creditícios, como as de improbidade administrativa, crimes ambientais e da Lei Anticorrupção.
+A comprovação é feita preferencialmente de forma automática, por consulta aos sistemas, e vale por 30 dias. Esses mesmos requisitos são os que a Receita monitora depois da concessão. Uma pendência que surge no meio do caminho pode levar ao cancelamento.
+## O que mudou na prática
+|Ponto|Como era|Como ficou com a IN 2.352/2026|
+|Prazo de análise|30 dias, prorrogáveis por mais 30 (art. 357 da IN RFB 2.121/2022)|Preferencialmente até 60 dias do protocolo|
+|Silêncio da Receita|Habilitação provisória, convertida em definitiva após 90 dias|Sem habilitação provisória|
+|Pedido incompleto|Tratamento variava por regime|Prazo interrompido até a complementação|
+|Dependência de outro órgão|Tratamento variava por regime|Prazo suspenso até a manifestação|
+|Coabilitação no Reporto|Pedido separado por estabelecimento|Regras específicas revogadas e rito unificado|
+A IN 2.352 revogou dez artigos da IN RFB nº 2.121/2022, que tratavam de regimes como Recap, Reidi, Remicex, empresas preponderantemente exportadoras, insumos da Zona Franca de Manaus, medicamentos e o Programa Mais Leite Saudável. Também revogou dispositivos da IN RFB nº 1.370/2013, sobre o Reporto.
+> Antes, a demora da Receita jogava a favor da empresa. Agora, quem depende da habilitação para fechar um contrato precisa protocolar com antecedência e com o pedido completo.
+## Cancelamento: o ponto que mais exige atenção
+A norma unifica as hipóteses de cancelamento, que pode ser pedido pela empresa ou feito de ofício quando houver:
+- descumprimento de requisitos legais;
+- declaração falsa;
+- omissão de informação relevante;
+- falta de regularização de pendência no prazo fixado.
+Com o cancelamento, a empresa perde o direito ao benefício a partir da data em que ele produz efeitos e deve recolher os tributos que deixou de pagar, com juros e multa. E um detalhe importante: **o cancelamento da habilitação derruba as coabilitações vinculadas.**
+Em paralelo, a IN RFB nº 2.332/2026, alterada pela IN RFB nº 2.341/2026, trata da manutenção dos benefícios. Segundo o que foi divulgado, até 31 de dezembro de 2026 a Receita apenas comunica irregularidades. A partir de 1º de janeiro de 2027 começam as intimações formais, com prazo de 30 dias úteis para regularizar.
+## Exemplo prático
+Uma concessionária de energia tem projeto habilitado no Reidi. Uma construtora de Santa Catarina é coabilitada para comprar materiais e serviços com suspensão de PIS e Cofins. O contrato de empreitada foi precificado considerando essa suspensão.
+Em 2027, a concessionária deixa um débito previdenciário sem regularizar no prazo da intimação. A habilitação é cancelada, e a coabilitação da construtora cai junto. As compras feitas com suspensão a partir dos efeitos do cancelamento passam a ser cobradas, com acréscimos.
+A construtora não deu causa ao problema, mas é ela quem recebe a cobrança. Se o contrato não tratar do assunto, a discussão sobre quem paga vai para o Judiciário.
+## O que o contrato precisa prever
+Sempre que o preço de um contrato depende de um regime especial, a habilitação deixa de ser um tema só fiscal e passa a ser um risco contratual. Algumas cláusulas ajudam:
+1. **Declaração de regularidade:** a parte habilitada declara que cumpre os requisitos e se obriga a mantê-los durante o contrato.
+2. **Dever de informar:** qualquer intimação da Receita sobre o benefício deve ser comunicada à outra parte em prazo curto, por exemplo, cinco dias úteis.
+3. **Reembolso:** se a habilitação for cancelada por culpa de uma das partes, ela reembolsa os tributos, juros e multas cobrados da outra.
+4. **Reajuste de preço:** perdido o benefício sem culpa de ninguém, o preço é recomposto pelo custo tributário efetivo.
+5. **Condição para assinatura ou faturamento:** em contratos novos, a vigência ou o primeiro faturamento ficam condicionados ao deferimento da habilitação.
+## Checklist para o empresário
+1. Liste todos os regimes especiais e benefícios federais que a empresa usa, inclusive como coabilitada.
+2. Confirme a adesão ao DTE e defina quem lê as mensagens toda semana.
+3. Emita as certidões federais e do FGTS e consulte o Cadin. Resolva as pendências antes de 1º de janeiro.
+4. Para pedidos novos, considere 60 dias de análise e nenhuma habilitação provisória no cronograma do projeto.
+5. Revise os contratos que dependem do benefício e inclua as cláusulas acima.
+## Conclusão
+A IN RFB nº 2.352/2026 traz mais previsibilidade ao pedido de habilitação, mas também deixa claro que o benefício fiscal é condicionado e pode ser perdido por uma pendência que, à primeira vista, nada tem a ver com o projeto. Para quem tem preço, margem ou contrato apoiado em um regime especial, regularidade fiscal contínua e cláusulas bem escritas são a proteção possível.
+*Este artigo tem caráter informativo e não substitui a análise do caso concreto.*
