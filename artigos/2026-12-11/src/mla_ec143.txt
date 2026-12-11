@@ -1,0 +1,48 @@
+# Emenda Constitucional nº 143/2026: o benefício fiscal da sua empresa ficou mais frágil, e o precatório pode vir com desconto
+@Manassés Lopes Advogados | Tributário, Contratos e Societário | 11 de dezembro de 2026
+Nesta sexta-feira (11/12), o Congresso Nacional promulgou a **Emenda Constitucional nº 143/2026**, originada da PEC 26/2026, conhecida como "emenda do ajuste". A estimativa do relator na Câmara, deputado Mauro Benevides Filho, é de impacto de até R$ 1 trilhão em dez anos.
+O debate público se concentrou em emendas parlamentares, fundo eleitoral e doações de empresas a campanhas. Para o empresário, porém, três pontos merecem mais atenção:
+- benefícios fiscais podem ser cortados em 20% se a dívida pública crescer;
+- novos benefícios só valem se vierem com estimativa de impacto e compensação;
+- precatórios de valor elevado passam por revisão no CNJ e por uma câmara de conciliação que pode propor desconto.
+Neste artigo, explicamos o que muda e o que fazer com contratos, investimentos e créditos contra a União.
+## O gatilho: quando os cortes entram em cena
+A emenda cria um mecanismo de contenção acionado pelo crescimento da **dívida bruta do governo em relação ao PIB**, constatado a partir de 2027. Acionado o gatilho, o crescimento real da despesa primária federal fica abaixo de 1,8% ao ano e entram em cena cortes predefinidos:
+|Item|Corte previsto|
+|Despesas administrativas correntes (saúde e educação preservadas)|30%|
+|Fundo Eleitoral|30%|
+|**Benefícios tributários (ressalvados os previstos na Constituição)**|**20%**|
+|Emendas parlamentares (com exceções)|10%|
+O corte de benefícios tributários não é automático hoje. Ele depende do gatilho e, para atingir cada benefício, de norma que o operacionalize. Mas ele passou a ter base constitucional, e isso muda a forma de calcular o risco de qualquer projeto apoiado em incentivo federal.
+> O benefício fiscal deixou de ser uma premissa estável do plano de negócios. Passou a ser uma variável com gatilho conhecido.
+## Novos benefícios: compensação ou nulidade
+A emenda leva para a Constituição regras que estavam na Lei de Responsabilidade Fiscal (LRF). Propostas que concedam benefício tributário ou ampliem despesa obrigatória precisam trazer:
+1. estimativa do impacto no ano de início da vigência e nos dois seguintes;
+2. medida de compensação, como aumento de receita ou redução permanente de despesa.
+A norma que descumprir essas exigências é **nula**. Também foi previsto um programa permanente de revisão de incentivos a empresas, com autorização administrativa, limites para concessão e cobrança de contrapartidas, e criado o Conselho de Governança Fiscal da União.
+Na prática, a tendência é de menos benefícios novos, mais condições para mantê-los e mais discussão judicial sobre a validade dos que forem concedidos sem compensação.
+## Precatórios: revisão no CNJ e conciliação com desconto
+Para quem tem crédito judicial contra a União, como uma restituição de PIS e Cofins ou uma indenização, a emenda traz duas novidades:
+- **Revisão prévia pelo CNJ:** antes de entrar no orçamento, o precatório pode passar por procedimento de verificação de fraude, erro de cálculo, duplicidade, identificação do beneficiário e requisitos de expedição.
+- **Câmara de conciliação:** precatórios de valor elevado são encaminhados a uma câmara que pode oferecer acordo com deságio e parcelamento. Segundo o que foi divulgado, as propostas seguirão condições uniformes, com percentuais mínimos de desconto por faixa de valor e natureza do crédito, sem condições individuais mais vantajosas.
+A composição da câmara e os percentuais dependem de regulamentação. O ponto que precisa ser verificado no texto publicado é se a recusa do credor preserva o pagamento integral na ordem cronológica.
+## Três situações práticas
+### 1. Indústria com incentivo federal no preço de venda
+Uma fabricante usa um regime de redução de tributo federal e repassou essa economia ao preço de um contrato de fornecimento de cinco anos. Se o gatilho for acionado e o benefício for reduzido em 20%, a margem cai e o contrato não prevê o que acontece.
+**O que fazer:** incluir cláusula de reequilíbrio tributário que trate expressamente de "redução, suspensão ou extinção de benefício fiscal", e não apenas de "criação ou aumento de tributo". As duas hipóteses são diferentes, e muitos contratos só cobrem a segunda.
+### 2. Compra de empresa com benefício no valuation
+Na aquisição de uma empresa cujo fluxo de caixa depende de incentivo federal, o preço calculado sobre 100% do benefício por dez anos ignora um risco que agora está na Constituição.
+**O que fazer:** fazer cenário com corte de 20% no valuation, prever ajuste de preço ou earn-out vinculado à manutenção do benefício e exigir declaração do vendedor sobre o cumprimento das contrapartidas.
+### 3. Empresa com precatório de restituição tributária
+Uma distribuidora tem precatório de R$ 18 milhões contra a União, a ser pago em 2028. Pela nova regra, o crédito pode ser submetido à câmara de conciliação, com proposta de desconto.
+**O que fazer:** antes de aceitar qualquer proposta, comparar com as alternativas já existentes, como a cessão do crédito no mercado, a compensação com tributos e a utilização na transação tributária com a PGFN. Se houver contrato de cessão em andamento, revisar quem assume o risco do deságio.
+## O que revisar até o fim do ano
+1. **Mapa de benefícios:** liste todos os incentivos federais que a empresa usa e estime o efeito de um corte de 20% no resultado.
+2. **Contratos de longo prazo:** confira se a cláusula de reequilíbrio cobre perda ou redução de benefício fiscal.
+3. **Projetos de investimento:** inclua o cenário de corte nas projeções apresentadas a bancos, sócios e investidores.
+4. **Acordos de sócios e M&A:** avalie cláusulas de ajuste de preço, earn-out e declarações sobre benefícios.
+5. **Precatórios e créditos judiciais:** levante valores, previsão de pagamento e alternativas antes da regulamentação da câmara de conciliação.
+6. **Contrapartidas:** organize a prova de cumprimento das contrapartidas exigidas por cada benefício. Com o programa permanente de revisão, essa documentação passa a ser a defesa da empresa.
+## Conclusão
+A Emenda Constitucional nº 143/2026 não cortou nenhum benefício fiscal hoje. Ela criou o caminho constitucional para isso e tornou mais difícil a criação de novos incentivos. Para quem tem margem, preço ou valuation apoiados em benefício federal, e para quem espera receber precatório, a recomendação é a mesma: revisar contratos e projeções agora, enquanto a regulamentação não chega.
+*Este artigo tem caráter informativo, foi elaborado com base nas informações divulgadas pela Agência Senado e por veículos de imprensa no dia da promulgação, e não substitui a análise do caso concreto nem a leitura do texto publicado no Diário Oficial.*
