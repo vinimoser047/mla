@@ -1,0 +1,54 @@
+# EC 143/2026: o corte de 20% nos benefícios fiscais e as minúcias que a manchete não conta
+@O Tributarista Minucioso · 11 de dezembro de 2026
+O Congresso promulgou nesta sexta-feira (11/12) a **Emenda Constitucional nº 143/2026**, fruto da PEC 26/2026. A manchete é fiscal: contenção de despesas acionada pelo crescimento da dívida, com impacto estimado de até R$ 1 trilhão em dez anos.
+Para o tributarista, a parte interessante está em três dispositivos: o corte de 20% nos benefícios tributários, a exigência de compensação para benefícios novos e a conciliação de precatórios com deságio. Vamos às minúcias.
+## O que foi promulgado, em uma tabela
+|Tema|Regra divulgada|
+|Gatilho|Crescimento da dívida bruta em relação ao PIB, constatado a partir de 2027|
+|Despesa primária|Crescimento real abaixo de 1,8% ao ano quando acionado o gatilho|
+|Benefícios tributários|Corte de 20%, ressalvados os previstos na Constituição|
+|Benefícios novos|Estimativa de impacto em três exercícios e medida de compensação, sob pena de nulidade|
+|Precatórios|Revisão prévia pelo CNJ e câmara de conciliação para os de valor elevado|
+|Cide-Digital|Autorização constitucional; alíquota de 5% fixada no PL 6.155/2026, que foi à sanção|
+|IPI|Mantido até a entrada em vigor do Imposto Seletivo|
+## Minúcia 1: o corte de 20% não se aplica sozinho
+A emenda fixa o percentual, mas o benefício tributário de cada contribuinte está em uma lei específica: uma redução de alíquota, um crédito presumido, uma suspensão. Para que a empresa pague mais, é preciso que alguma norma reduza aquele benefício concreto.
+Isso abre três perguntas que a regulamentação terá de responder:
+1. **Qual a base dos 20%?** O valor global dos gastos tributários do demonstrativo do orçamento ou cada benefício individualmente? Um corte global permite escolher quais benefícios cortar; um corte individual atinge todos de forma linear.
+2. **Qual o instrumento?** Lei ordinária, lei complementar ou ato do Executivo nos casos em que a alíquota pode ser alterada por decreto?
+3. **Qual a vigência?** Aqui entra a minúcia seguinte.
+## Minúcia 2: reduzir benefício é aumentar tributo
+O Supremo Tribunal Federal já decidiu que a redução ou a revogação de benefício fiscal equivale a aumento indireto de tributo e, por isso, deve respeitar a anterioridade (RE 564.225 AgR, Primeira Turma). Se a lógica for mantida, o corte de 20% não poderá valer no dia seguinte à sua publicação: dependerá da anterioridade anual e da nonagesimal, conforme o tributo.
+Há ainda o art. 178 do Código Tributário Nacional: a isenção concedida **por prazo certo e sob condição onerosa** não pode ser revogada ou modificada enquanto durar o prazo. A Súmula 544 do STF vai no mesmo sentido. A empresa que fez investimento ou gerou empregos como contrapartida de um benefício com prazo definido terá argumento forte contra o corte, desde que tenha guardado a prova da contrapartida cumprida.
+> Minúcia: o art. 178 do CTN protege a isenção onerosa e com prazo. Benefício sem prazo ou sem contrapartida não tem essa proteção.
+## Minúcia 3: o que fica fora por estar na Constituição
+O corte ressalva os benefícios previstos na própria Constituição. A lista exata dependerá da regulamentação, mas, pela redação divulgada, tendem a ficar de fora:
+- o **Simples Nacional**, previsto no art. 146, III, "d", e no art. 179 da Constituição;
+- a **Zona Franca de Manaus**, protegida pelos arts. 40 e 92-A do ADCT;
+- as **reduções de 30% e 60% e as alíquotas zero do IBS e da CBS**, cujos setores foram listados na própria Emenda Constitucional nº 132/2023.
+Imunidades, como a das exportações, não são benefícios fiscais: são limitações ao poder de tributar e não entram na conta. Sobram, portanto, os benefícios criados por lei ordinária, como créditos presumidos, regimes especiais e reduções setoriais de IR e de contribuições.
+## Minúcia 4: a compensação já existia, a nulidade é nova
+Não é a primeira vez que se exige estimativa de impacto para benefício fiscal. O art. 14 da Lei de Responsabilidade Fiscal pede estimativa e medida de compensação. O art. 113 do ADCT, incluído pela Emenda nº 95/2016, exige a estimativa de impacto para proposição legislativa que crie renúncia de receita.
+A novidade é a consequência expressa: **a norma que não trouxer a compensação é nula**. Isso dá ao contribuinte e ao próprio Fisco um fundamento constitucional direto para discutir a validade de benefícios concedidos sem o cumprimento das exigências. O risco, para a empresa beneficiada, é ter o incentivo questionado anos depois.
+## Minúcia 5: precatório com deságio não é novidade, mas a escala é
+O art. 100, § 20, da Constituição, incluído pela Emenda nº 94/2016, já permitia acordo direto para precatórios de grande valor, com redução máxima de 40%. E o § 11 do mesmo artigo, com a redação da Emenda nº 113/2021, autoriza o uso do precatório para compensar débitos inscritos em dívida ativa, comprar imóveis públicos e pagar outorgas.
+Segundo o que foi divulgado, a EC 143/2026 vai além em dois pontos:
+- cria a revisão prévia do precatório pelo CNJ, antes da inclusão no orçamento;
+- prevê condições uniformes de deságio por faixa de valor e natureza do crédito, sem negociação individual mais vantajosa.
+A minúcia que decide tudo: **o acordo continua sendo voluntário?** Se a recusa do credor mantiver o pagamento integral na ordem cronológica, a câmara é uma opção. Se a recusa implicar atraso ou parcelamento forçado, a discussão será de outra natureza. Essa resposta só virá com o texto publicado e a lei que regulamentar a câmara.
+## Quem deve se preocupar agora
+|Perfil|Ponto de atenção|
+|Empresa com crédito presumido ou regime especial federal|Corte de 20% em caso de gatilho|
+|Empresa com benefício oneroso e com prazo certo|Guardar prova das contrapartidas (art. 178 do CTN)|
+|Credor de precatório de valor elevado|Revisão no CNJ e proposta de deságio|
+|Empresa do Simples ou da Zona Franca|Tende a ficar fora do corte|
+|Plataforma digital de grande porte|Cide-Digital com base constitucional|
+## O que fazer
+1. **Separe os benefícios:** constitucionais, legais com prazo e contrapartida, e legais sem prazo. O risco é diferente em cada grupo.
+2. **Organize a prova da contrapartida:** investimentos, empregos, metas de exportação. É ela que sustenta o argumento do art. 178 do CTN.
+3. **Simule o corte:** 20% a menos de benefício, a partir do exercício seguinte ao da norma que o operacionalizar.
+4. **Mapeie precatórios:** valor, previsão de pagamento e uso alternativo em compensação ou transação.
+5. **Acompanhe a regulamentação:** base de cálculo do corte, instrumento normativo e regras da câmara de conciliação.
+## Conclusão
+A EC 143/2026 colocou na Constituição um corte de benefícios que ainda não tem endereço. Até a regulamentação, o percentual é uma ameaça e não uma cobrança. As minúcias que vão definir quem paga a conta já estão no ordenamento: anterioridade, art. 178 do CTN e a voluntariedade do acordo de precatório. Quem se organizar antes terá argumento quando o gatilho for acionado.
+*Este artigo tem caráter informativo, foi elaborado com base nas informações divulgadas pela Agência Senado e pela imprensa no dia da promulgação e não substitui a análise do caso concreto nem a leitura do texto oficial publicado no Diário Oficial.*
