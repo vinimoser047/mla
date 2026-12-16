@@ -1,0 +1,46 @@
+# Lei 15.588/2026: a Cide-Digital foi sancionada, e a conta pode chegar ao contrato da sua empresa
+@Manassés Lopes Advogados | Tributário, Contratos e Societário | 16 de dezembro de 2026
+O presidente em exercício sancionou, sem vetos, a **Lei nº 15.588/2026**, publicada no Diário Oficial de 16/12/2026. A lei nasceu do PL 6.155/2026, parte do pacote de ajuste fiscal, e reúne medidas que vão do aumento da CSLL dos bancos ao Imposto de Renda sobre investimentos hoje isentos.
+A medida que mais chamou atenção foi a **Cide-Digital**, apresentada como "taxação das big techs". Para a maioria das empresas brasileiras, porém, a pergunta não é se elas pagarão a contribuição. É **quanto dela vai aparecer na fatura** de anúncios, comissões de marketplace e serviços de dados a partir de abril de 2027.
+## O que a lei sancionou, em uma tabela
+|Medida|Regra divulgada|Início|
+|Cide-Digital|5% sobre a receita bruta mensal no Brasil de serviços digitais|Abril de 2027|
+|CSLL dos bancos|De 20% para 25%|Abril de 2027|
+|IR sobre LCI, LCA, LIG, CRI, CRA, FII e Fiagro|5% retido no resgate, para pessoas físicas que investirem a partir de 2027|2027|
+|Sistema S|Retenção pela Receita Federal passa de 3,5% para 7% da contribuição|Conforme a lei|
+|Imposto Seletivo|Isenção para PcD em veículos de até R$ 200 mil e para veículos sustentáveis; redução de 10% a 40% para pequenos produtores de bebidas|Conforme a lei|
+Segundo o relator no Senado, a lei deve arrecadar cerca de R$ 20 bilhões em 2027.
+## Quem paga a Cide-Digital
+A contribuição alcança empresas de serviços digitais com receita anual de **pelo menos R$ 100 milhões no Brasil e € 750 milhões no mundo**. Segundo análises do setor sobre o texto aprovado, o faturamento global é somado por grupo econômico, e os serviços tributados envolvem três grupos:
+- **publicidade digital**, inclusive mídia programática e anúncios em aplicativos e plataformas;
+- **intermediação**, como marketplaces e plataformas de delivery, mobilidade, turismo e classificados;
+- **exploração de dados** de usuários localizados no Brasil.
+Ficam de fora, entre outros, serviços financeiros e de pagamento, telecomunicações e segurança da informação. A alíquota pode ser reduzida em até 75% para empresas que empreguem intensivamente mão de obra com vínculo no país.
+> A Cide-Digital incide sobre a receita bruta, e não sobre o lucro. Tributos sobre receita costumam ser repassados ao preço. Quem compra o serviço deve se preparar para isso.
+## Onde a contribuição chega à sua empresa
+### 1. Anúncios e mídia digital
+A loja que investe R$ 10 mil por mês em anúncios em plataformas pode ver esse custo subir. A Associação Brasileira das Empresas de Software (ABES) estimou, em nota técnica, que o repasse integral representaria cerca de R$ 6 mil a mais por ano nesse exemplo: 5% sobre R$ 120 mil de mídia anual.
+### 2. Comissões de marketplace e de aplicativos
+Indústrias, varejistas, restaurantes e produtores que vendem por marketplace ou por aplicativo de entrega pagam comissão sobre cada venda. Se a plataforma repassar a contribuição, a comissão sobe, e a margem do vendedor cai.
+### 3. Contratação de plataformas estrangeiras
+Segundo a nota da ABES sobre o texto aprovado, quem paga prestadores no exterior pode ter de **reter e recolher** a contribuição. Esse ponto precisa ser conferido no texto publicado, porque, se confirmado, a empresa brasileira passa a ter uma obrigação nova e responde pelo valor não retido.
+## O que revisar nos contratos
+Os contratos com plataformas costumam ser de adesão, com pouco espaço para negociação. Ainda assim, há três pontos que a empresa pode e deve verificar:
+1. **Cláusula de reajuste por tributo novo.** Veja se o contrato permite que a plataforma repasse "qualquer tributo criado ou majorado". Se permitir, peça aviso prévio e demonstração do valor repassado.
+2. **Contratos de longo prazo com agências e fornecedores de mídia.** Defina quem absorve a Cide-Digital se o veículo repassar o custo durante a vigência. Sem cláusula, a discussão vira reequilíbrio econômico-financeiro, com resultado incerto.
+3. **Contratos com prestadores no exterior.** Inclua cláusula de *gross-up* ou de retenção, que deixe claro se o preço é líquido ou bruto de tributos retidos no Brasil. Essa cláusula já é usual para IRRF e CIDE-Royalties e passa a ser indispensável para serviços digitais.
+## E se a empresa for a plataforma?
+Empresas brasileiras de software, mídia, varejo com marketplace próprio ou programas de fidelidade devem verificar se seus serviços se enquadram em alguma das categorias e se o grupo econômico atinge os limites de faturamento. Nesse caso, o planejamento envolve:
+- separar contábil e contratualmente as receitas de serviços digitais das demais receitas;
+- avaliar a redução de até 75% ligada à mão de obra com vínculo no país, conforme a regulamentação;
+- revisar a precificação para 2027 e os contratos com clientes para viabilizar o repasse.
+## O que fazer até abril de 2027
+1. **Mapeie gastos com plataformas digitais:** anúncios, comissões, dados e serviços contratados no exterior.
+2. **Leia as cláusulas de reajuste** dos contratos com plataformas e agências.
+3. **Inclua cláusulas de gross-up e retenção** nos contratos com prestadores estrangeiros.
+4. **Reveja a precificação** de produtos vendidos por marketplace ou aplicativo.
+5. **Se a empresa presta serviço digital**, avalie o enquadramento do grupo nos limites de R$ 100 milhões e € 750 milhões.
+6. **Acompanhe a regulamentação** da Receita Federal sobre base de cálculo, retenção e redução por mão de obra.
+## Conclusão
+A Lei nº 15.588/2026 cria uma contribuição sobre grandes plataformas, mas o efeito econômico tende a se espalhar pela cadeia. Quem anuncia, vende por marketplace ou contrata serviço digital no exterior tem até abril de 2027 para revisar contratos e preços. É um prazo curto para quem depende de contratos de adesão, e suficiente para quem começar agora.
+*Este artigo tem caráter informativo, foi elaborado com base nas informações divulgadas pela Agência Senado em 16/12/2026 e em análises públicas do texto aprovado, e não substitui a análise do caso concreto nem a leitura do texto da Lei nº 15.588/2026 publicado no Diário Oficial.*

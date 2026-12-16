@@ -1,0 +1,50 @@
+# CBS e IBS em 2027: mais prazo para pagar, mas com pagamento estimado todo mês
+@Manassés Lopes Advogados | Tributário, Contratos e Societário | 16 de dezembro de 2026
+A Receita Federal e o Comitê Gestor do IBS (CGIBS) publicaram, em edição extra do Diário Oficial de 16/12/2026, o **Ato Conjunto RFB/CGIBS nº 15/2026**. Ele cria um regime transitório de pagamento da CBS e do IBS para os períodos de **janeiro a outubro de 2027**, com base na Lei Complementar nº 227/2026.
+A notícia foi recebida como "mais prazo". Está correto, mas incompleto. O prazo maior vale para o **saldo definitivo**. Em troca, a empresa passa a ter um **pagamento estimado mensal**, que vence antes.
+Para o empresário, isso mexe em três frentes:
+- o caixa de 2027, que passa a ter dois vencimentos por tributo e por mês;
+- a rotina do financeiro e da contabilidade, que precisa fechar débitos e créditos mais cedo;
+- os contratos com fornecedores e clientes, porque o crédito tomado no mês passa a ter valor de caixa imediato.
+## O que o Ato Conjunto nº 15/2026 estabelece
+|Tema|Regra|
+|Pagamento estimado|Até o último dia útil do mês seguinte ao da apuração|
+|Cálculo do estimado|Débitos do período menos créditos, quando o resultado for positivo|
+|Saldo da CBS (jan. a maio/2027)|Até o último dia útil do segundo mês seguinte|
+|Saldo do IBS (jan. a mar./2027)|Até o último dia útil de abril de 2027|
+|Saldo do IBS (abr. e maio/2027)|Até o último dia útil do segundo mês seguinte|
+|Saldo da CBS e do IBS (jun. a out./2027)|Até o dia 15 do segundo mês seguinte|
+|Vencimento em dia não útil|Antecipa para o dia útil anterior|
+|Importação de bens materiais|Fora do regime transitório|
+O ato não altera alíquotas, fatos geradores nem regras de cálculo. Ele trata apenas de **quando** pagar.
+## Na prática: um exemplo com números
+Uma distribuidora apura, em março de 2027, R$ 400 mil de débitos de CBS e R$ 310 mil de créditos já apropriados. A diferença positiva é de R$ 90 mil.
+- **Até 30/04/2027** (último dia útil de abril), ela paga os R$ 90 mil como estimativa.
+- Em abril, a contabilidade identifica R$ 25 mil de créditos de março que não tinham sido lançados, como notas de frete que chegaram atrasadas.
+- **Até 31/05/2027**, a empresa ajusta a apuração. O saldo definitivo de março cai para R$ 65 mil. Como já pagou R$ 90 mil pela estimativa, o valor recolhido a maior deve ser tratado conforme as regras de restituição ou compensação.
+O mesmo exemplo mostra o outro lado: se a empresa pagar a estimativa **inteira e correta** até 30/04, não precisa de um segundo pagamento. O ato prevê que quem quita integralmente o saldo até o último dia útil do mês seguinte fica **dispensado** de calcular e recolher a estimativa daquele mês e tributo.
+> O prazo extra existe para ajustar a apuração, e não para adiar o pagamento. Quem tratar o segundo vencimento como data principal vai ter problema de caixa já em abril de 2027.
+## O crédito de um mês pode pagar o débito do mês anterior
+Durante o regime transitório, o crédito de CBS ou de IBS apropriado em um mês pode ser usado para quitar débito **do mesmo tributo**, de período anterior, **ainda não vencido**.
+Esse ponto tem efeito direto nas relações comerciais. Se o fornecedor atrasar a emissão da nota fiscal ou o pagamento do tributo, o crédito do comprador atrasa, e a empresa pode perder a chance de usá-lo contra o saldo do mês anterior.
+Por isso, o tema não é só da contabilidade. Ele entra nos contratos.
+## Três ajustes contratuais para fazer agora
+### 1. Prazo de emissão do documento fiscal
+Inclua no contrato de fornecimento um prazo máximo para emissão da nota fiscal após a entrega ou a prestação do serviço, como cinco dias úteis, com obrigação de corrigir dados em prazo curto. Sem documento, não há crédito.
+### 2. Responsabilidade pelo crédito perdido
+Preveja que o fornecedor responde pelo prejuízo quando o crédito do comprador for glosado ou atrasado por erro, omissão ou atraso na emissão do documento ou no recolhimento do tributo. Defina o critério do ressarcimento, por exemplo, o valor do crédito acrescido de encargos.
+### 3. Arranjos de pagamento e split payment
+O ato aplica os mesmos prazos aos débitos dos arranjos de pagamento previstos no art. 312-A do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026. Se a empresa recebe por cartão, Pix ou boleto, revise com as instituições de pagamento e com os clientes como será tratada a parcela de tributo retida na liquidação.
+## Apuração assistida: obrigatória quando disponível
+A Receita Federal, para a CBS, e o CGIBS, para o IBS, poderão oferecer a apuração assistida da estimativa. **Quando estiver disponível, o uso será obrigatório.**
+Isso significa que os dados enviados nos documentos fiscais eletrônicos alimentarão a apuração. Erro de cadastro, de classificação ou de código de tributação aparece direto na guia. O cuidado com a nota fiscal de saída e a conferência das notas de entrada passam a ser parte do fechamento mensal.
+## O que fazer até janeiro de 2027
+1. **Refaça o fluxo de caixa de 2027** com dois vencimentos por tributo: a estimativa no mês seguinte e o saldo no segundo mês seguinte.
+2. **Defina a política interna:** pagar a estimativa integral e dispensar o segundo pagamento, ou pagar a estimativa e ajustar depois. A escolha depende da qualidade da apuração da empresa.
+3. **Antecipe o fechamento contábil** para que os créditos do mês estejam lançados antes do último dia útil do mês seguinte.
+4. **Revise os contratos com fornecedores** para incluir prazo de emissão de documento fiscal e responsabilidade pelo crédito perdido.
+5. **Converse com as instituições de pagamento** sobre a liquidação com retenção de tributo.
+6. **Treine o time fiscal** para a apuração assistida, que será obrigatória quando oferecida.
+## Conclusão
+O Ato Conjunto RFB/CGIBS nº 15/2026 dá fôlego para a empresa conferir a apuração no primeiro ano da CBS e do IBS. Em troca, cobra disciplina: uma estimativa mensal com vencimento curto e a necessidade de crédito apropriado a tempo. Quem ajustar caixa, rotina e contratos antes de janeiro transforma o regime transitório em vantagem. Quem não ajustar vai descobrir o pagamento estimado no fim de fevereiro de 2027, no primeiro vencimento.
+*Este artigo tem caráter informativo, foi elaborado com base nas informações divulgadas pela Receita Federal e pelo Ministério da Fazenda em 16/12/2026 e não substitui a análise do caso concreto nem a leitura do texto publicado no Diário Oficial.*

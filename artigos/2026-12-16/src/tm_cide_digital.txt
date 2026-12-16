@@ -1,0 +1,47 @@
+# Cide-Digital sancionada: as minúcias da Lei 15.588/2026 que a "taxação das big techs" esconde
+@O Tributarista Minucioso · 16 de dezembro de 2026
+O PL 6.155/2026 virou a **Lei nº 15.588/2026**, sancionada sem vetos em 15/12 e publicada no Diário Oficial em 16/12. Já tratamos aqui do Imposto de Renda de 5% sobre LCI, LCA, CRI, CRA, FII e Fiagro, que também está na lei. Hoje, o foco é a **Cide-Digital**.
+A manchete fala em big techs. A minúcia mostra um tributo sobre receita bruta, com corte por grupo econômico, redutor de até 75% e possível retenção por quem paga. Vamos a elas.
+## A Cide-Digital em uma tabela
+|Elemento|Regra divulgada|
+|Alíquota|5%|
+|Base|Receita bruta mensal no Brasil com serviços digitais|
+|Limites de porte|R$ 100 milhões de receita no Brasil e € 750 milhões no mundo|
+|Redutor|Até 75% para empresas com uso intensivo de mão de obra com vínculo no país|
+|Exclusões|Serviços financeiros e de pagamento, telecomunicações, segurança da informação, entre outros|
+|Início|Abril de 2027|
+## Minúcia 1: CIDE precisa de intervenção, e não só de arrecadação
+A contribuição de intervenção no domínio econômico tem fundamento no art. 149 da Constituição. Sua validade depende de uma **finalidade interventiva** e, segundo parte relevante da doutrina, da destinação do produto da arrecadação a essa finalidade.
+A Cide-Digital nasceu dentro de um pacote de ajuste fiscal, com estimativa de arrecadação divulgada pelo relator. A Emenda Constitucional nº 143/2026, promulgada em 11/12, trouxe autorização constitucional para a contribuição, o que reduz a discussão sobre a competência. A discussão sobre a destinação dos recursos e a referibilidade ao grupo contribuinte, porém, continua aberta e é o primeiro ponto a ser examinado no texto publicado.
+## Minúcia 2: o limite é do grupo, e não da empresa
+Os limites de R$ 100 milhões no Brasil e € 750 milhões no mundo, segundo as análises do texto aprovado, são apurados por **grupo econômico**. O número de € 750 milhões não é aleatório: é o mesmo patamar usado pela OCDE no Pilar Dois e na declaração país a país (*country-by-country report*).
+Consequência prática: uma empresa média brasileira de tecnologia, adquirida por um grupo multinacional, pode passar a ser contribuinte no dia seguinte ao fechamento da operação. O tema entra na *due diligence* e no preço das operações de M&A do setor.
+> Minúcia: em operação societária com grupo estrangeiro, o porte do comprador pode transformar a empresa-alvo em contribuinte da Cide-Digital.
+## Minúcia 3: receita bruta, e não lucro
+A contribuição incide sobre a receita bruta. No texto do projeto, a base excluía, entre outros, os tributos sobre a própria receita cobrados do adquirente, os descontos incondicionais, os serviços cancelados e os valores pertencentes a terceiros.
+Essa última exclusão é decisiva para marketplaces e plataformas de intermediação. A receita da plataforma deve ser a **comissão**, e não o valor total transacionado. A linha que separa a receita própria do valor repassado ao vendedor precisa estar clara nos contratos e na contabilidade.
+## Minúcia 4: anterioridade respeitada, com folga curta
+Lei publicada em 16/12/2026, cobrança a partir de abril de 2027. A anterioridade anual (art. 150, III, "b", da Constituição) está atendida, porque a cobrança começa no exercício seguinte. A nonagesimal (art. 150, III, "c") também, porque abril fica além dos 90 dias contados da publicação, que terminam em meados de março.
+Não há, portanto, discussão sobre a anterioridade da lei como um todo. Ela pode surgir se a alíquota for alterada pelo Executivo, possibilidade apontada nas análises do texto, e não houver respeito à noventena.
+## Minúcia 5: o redutor de até 75% depende de regulamento
+A redução de até 75% para empresas com uso intensivo de mão de obra com vínculo no país foi incluída durante a tramitação, com menção a plataformas de entrega e mobilidade. O texto divulgado fala em redução "de até" 75%. Faixas, critérios de intensidade e forma de comprovação dependem de regulamentação.
+Quem pretende usar o redutor deve organizar desde já os dados de folha, número de empregados e receita, porque a prova será exigida.
+## Minúcia 6: retenção por quem paga
+Segundo a nota técnica da ABES sobre o texto aprovado, a empresa brasileira que paga serviço digital a prestador no exterior pode ter de **reter e recolher** a contribuição, inclusive micro e pequenas empresas, com responsabilidade em caso de falha.
+Se confirmada no texto publicado, essa regra se soma às retenções que já existem nas remessas ao exterior, como o IRRF e a CIDE-Royalties. A minúcia de sempre volta a valer: o contrato precisa dizer se o preço é **bruto ou líquido** de tributos, ou o custo da retenção fica com quem paga.
+## Quem deve prestar atenção
+|Perfil|Ponto de atenção|
+|Anunciante em plataformas digitais|Repasse da Cide-Digital ao preço da mídia|
+|Vendedor em marketplace ou aplicativo|Aumento de comissão|
+|Empresa que contrata plataforma estrangeira|Possível retenção e cláusula de gross-up|
+|Empresa de tecnologia em processo de venda a grupo estrangeiro|Enquadramento pelo grupo econômico|
+|Plataforma com muitos empregados|Redutor de até 75%|
+## O que fazer
+1. **Leia o texto publicado da Lei nº 15.588/2026**, com atenção à definição de serviços digitais, à retenção e às regras de grupo econômico.
+2. **Separe receitas** de serviços digitais, receitas próprias e valores de terceiros.
+3. **Revise contratos de remessa ao exterior** para definir preço bruto ou líquido.
+4. **Inclua a Cide-Digital na due diligence** de operações com grupos estrangeiros.
+5. **Guarde a prova de mão de obra** para o redutor, enquanto a regulamentação não sai.
+## Conclusão
+A Lei nº 15.588/2026 tornou a Cide-Digital realidade a partir de abril de 2027. O alvo declarado são as grandes plataformas, mas a contribuição sobre receita bruta, com corte por grupo econômico e possível retenção na fonte, alcança muito mais gente do que a manchete sugere. As minúcias estão na definição de serviço digital, na base de cálculo e na regulamentação do redutor. É ali que cada empresa vai descobrir se paga, se retém ou se apenas recebe a conta no preço.
+*Este artigo tem caráter informativo, foi elaborado com base nas informações divulgadas pela Agência Senado em 16/12/2026 e em análises públicas do texto aprovado, e não substitui a análise do caso concreto nem a leitura do texto da Lei nº 15.588/2026 publicado no Diário Oficial.*
