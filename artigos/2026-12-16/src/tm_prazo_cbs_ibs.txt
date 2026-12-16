@@ -1,0 +1,52 @@
+# Ato Conjunto nº 15/2026: o "prazo maior" da CBS e do IBS tem um pagamento escondido no meio
+@O Tributarista Minucioso · 16 de dezembro de 2026
+Saiu na edição extra do Diário Oficial desta quarta-feira (16/12) o **Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026**. Aprovado pelo Conselho Superior do Comitê Gestor do IBS na 22ª Reunião Extraordinária, em 11/12, ele cria um regime transitório de pagamento da CBS e do IBS para os períodos de janeiro a outubro de 2027, com fundamento na Lei Complementar nº 227/2026.
+A manchete fala em prazo ampliado. A leitura atenta mostra que o prazo ampliado vem acompanhado de um **pagamento estimado** com vencimento curto. Vamos às minúcias.
+## O calendário, em uma tabela
+|Período de apuração|Estimativa|Saldo definitivo|
+|CBS de jan. a maio/2027|Último dia útil do mês seguinte|Último dia útil do 2º mês seguinte|
+|IBS de jan. a mar./2027|Último dia útil do mês seguinte|Último dia útil de abril/2027|
+|IBS de abr. e maio/2027|Último dia útil do mês seguinte|Último dia útil do 2º mês seguinte|
+|CBS e IBS de jun. a out./2027|Último dia útil do mês seguinte|Dia 15 do 2º mês seguinte|
+Os vencimentos que caírem em dia não útil são **antecipados**, e não prorrogados.
+## Minúcia 1: a estimativa não é um palpite
+O nome engana. O "valor estimado" não é uma estimativa livre, como a do IRPJ por estimativa mensal. Segundo o que foi divulgado, ele é a **diferença positiva entre débitos e créditos do período**:
+- na CBS, débitos das operações (incluídos ajustes a débito) menos créditos de aquisições, créditos presumidos, ajustes a crédito e demais créditos admitidos pelo Decreto nº 12.955/2026;
+- no IBS, a mesma lógica, com débitos das operações, créditos das aquisições e créditos presumidos.
+São excluídos os débitos já extintos por outras modalidades previstas na regulamentação, como o recolhimento na liquidação financeira, para evitar pagamento em dobro. O valor recolhido como estimativa é deduzido do débito do período, na ordem que a regulamentação fixar.
+> Minúcia: a estimativa é a apuração do mês feita com o que se tem até o vencimento. O segundo prazo serve para completar essa apuração, e não para começar a fazê-la.
+## Minúcia 2: o IBS do 1º trimestre tem um prazo próprio
+Para o IBS de janeiro, fevereiro e março de 2027, o saldo pode ser pago até o último dia útil de **abril de 2027**. Ou seja, o saldo de janeiro ganha quase três meses, o de fevereiro dois e o de março apenas um. Para março, o vencimento do saldo coincide com o da estimativa.
+É uma regra pensada para o arranque do IBS, que começa com alíquota de teste e com o CGIBS ainda estruturando sistemas. Quem fizer o cronograma de caixa com uma regra única de "segundo mês seguinte" para todo o ano vai errar março.
+## Minúcia 3: a dispensa da estimativa
+Quem **quitar integralmente** o saldo do tributo até o último dia útil do mês seguinte não precisa calcular nem recolher a estimativa daquele tributo e daquele mês. Na prática, o regime transitório é opcional para quem já fecha a apuração em tempo.
+A pergunta que o texto divulgado não responde é o que acontece quando a estimativa é paga a menor. A notícia oficial não menciona multa, juros nem margem de tolerância. A resposta deve estar no próprio Ato Conjunto ou nas regras gerais de cobrança da LC nº 214/2025 e da LC nº 227/2026, e precisa ser conferida no texto publicado antes de qualquer política interna de "pagar menos e ajustar depois".
+## Minúcia 4: crédito novo paga débito velho
+Durante o regime transitório, o crédito de CBS ou de IBS apropriado em um mês pode extinguir débito **do mesmo tributo**, de período anterior, **desde que ainda não vencido**.
+Três condições estão nessa frase:
+1. **Mesmo tributo:** crédito de CBS não paga IBS, e vice-versa.
+2. **Período anterior:** a regra olha para trás, permitindo que o crédito de abril reduza o saldo de março.
+3. **Débito não vencido:** passado o prazo do saldo definitivo, o crédito novo não socorre o débito antigo.
+Isso conversa com uma regra estrutural da LC nº 214/2025: o crédito, como regra, depende da extinção do débito na etapa anterior. O fornecedor que atrasa nota ou pagamento atrasa também o crédito do cliente, e agora com um custo de caixa mensurável.
+## Minúcia 5: apuração assistida obrigatória
+A Receita Federal, para a CBS, e o CGIBS, para o IBS, poderão oferecer a apuração assistida da estimativa. **Quando disponível, o uso é obrigatório.**
+Na prática, a apuração passa a ser montada a partir dos documentos fiscais eletrônicos. O contribuinte deixa de ser quem calcula e passa a ser quem confere. O erro deixa de estar na planilha e passa a estar na nota.
+## Minúcia 6: o que fica de fora
+- **Importação de bens materiais:** a CBS e o IBS sobre a importação seguem fora do regime transitório.
+- **Alíquotas, incidência e base de cálculo:** o ato não mexe em nenhuma delas.
+- **Arranjos de pagamento:** os débitos previstos no art. 312-A do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026 seguem os mesmos prazos.
+## Quem deve prestar mais atenção
+|Perfil|Ponto de atenção|
+|Empresa com muitos fornecedores e notas que chegam atrasadas|Crédito fora do prazo da estimativa|
+|Varejo com recebimento por cartão e Pix|Conciliação entre o débito do mês e o valor retido na liquidação|
+|Importador|Regime transitório não se aplica à importação de bens|
+|Empresa com fechamento contábil lento|Dois vencimentos por tributo, todo mês|
+## O que fazer
+1. **Monte o calendário de 2027** com as datas da tabela, tratando à parte o IBS do 1º trimestre.
+2. **Leia o Ato Conjunto nº 15/2026 publicado** para verificar a consequência da estimativa paga a menor.
+3. **Decida a política:** quitar tudo no primeiro prazo, com dispensa da estimativa, ou estimar e ajustar.
+4. **Ajuste o controle de créditos** por tributo e por competência, para usar o crédito novo contra o débito não vencido.
+5. **Prepare o time para a apuração assistida**, que, quando chegar, não será opcional.
+## Conclusão
+O Ato Conjunto RFB/CGIBS nº 15/2026 é uma boa notícia para o primeiro ano da reforma, mas não é um adiamento. É um regime de **pagamento por estimativa com ajuste posterior**, com regras próprias para o IBS do 1º trimestre, para o uso de créditos e para a importação. A minúcia que separa o alívio do susto é simples: o primeiro vencimento continua no mês seguinte.
+*Este artigo tem caráter informativo, foi elaborado com base nas informações divulgadas pela Receita Federal e pelo Ministério da Fazenda em 16/12/2026 e não substitui a análise do caso concreto nem a leitura do texto publicado no Diário Oficial.*
