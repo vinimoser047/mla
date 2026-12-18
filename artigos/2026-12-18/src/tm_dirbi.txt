@@ -1,0 +1,59 @@
+# Dirbi 2027: as minúcias da IN RFB 2.353/2026, que traz a CBS e 38 novos benefícios para a declaração
+@O Tributarista Minucioso · 18 de dezembro de 2026
+A Receita Federal divulgou hoje, 18/12, a ampliação da lista de benefícios fiscais que devem ser informados na **Dirbi** (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária). A norma é a **Instrução Normativa RFB nº 2.353/2026**, publicada em edição extra do Diário Oficial de 07/12/2026, que substitui o Anexo Único da IN RFB nº 2.198/2024.
+A notícia oficial resume em três linhas: a lista passa de 173 para 211 itens, a CBS entra na declaração e o PIS/Cofins é atualizado. As minúcias estão no anexo. Vamos a elas.
+## A mudança em uma tabela
+|Elemento|Regra|
+|Norma|IN RFB nº 2.353/2026 (novo Anexo Único da IN RFB nº 2.198/2024)|
+|Itens novos|38, numerados de 174 a 211|
+|Tributos dos novos itens|IRPJ, CSLL, IRRF, IPI, Imposto de Importação e AFRMM, entre outros|
+|CBS|Passa a ser informada a partir do período de apuração de janeiro de 2027|
+|PIS/Cofins|Período final de preenchimento em dezembro de 2026|
+|Primeira entrega com os novos itens|20/03/2027 (período de janeiro de 2027)|
+## Minúcia 1: a Dirbi deixa de ser só PIS/Cofins e contribuição previdenciária
+A Dirbi nasceu, em 2024, com foco em benefícios de PIS/Cofins e contribuição previdenciária. A IN RFB nº 2.294/2025 já havia incluído os itens 89 a 173 a partir de janeiro de 2026. Agora, os itens 174 a 211 avançam sobre o **Imposto de Renda e a CSLL**, inclusive deduções e exclusões que antes apareciam apenas na ECF, uma vez por ano.
+Entre os novos itens, segundo o anexo:
+- **174 a 179:** Sudene e Sudam (redução de 75% do IRPJ, reinvestimento de 30% e isenção para fabricantes de bens de inclusão digital);
+- **181 a 187:** incentivos ao audiovisual, inclusive o abatimento de 70% do IRRF sobre remessas ao exterior;
+- **192 a 194:** dedução de seguros, planos de saúde, previdência complementar e Fapi de empregados e dirigentes;
+- **195:** crédito presumido de até 9% sobre lucros de controladas no exterior;
+- **198:** depreciação integral de bens da atividade rural no ano da aquisição;
+- **200 a 203:** inovação tecnológica, incluindo exclusão de subvenções para P&D;
+- **206 a 211:** importações científicas e indústria naval (Registro Especial Brasileiro).
+> Minúcia: a periodicidade muda tudo. A dedução que a empresa do Lucro Real informava uma vez por ano, na ECF, passa a ser declarada mês a mês, até o dia 20 do segundo mês seguinte.
+## Minúcia 2: a CBS entra pela porta dos regimes especiais
+A CBS não ganhou uma lista própria de benefícios. Ela foi incluída em itens **já existentes**, de regimes que sobrevivem à Reforma Tributária:
+- **item 3:** Reidi;
+- **item 4:** Reporto;
+- **itens 92 e 93:** RET Incorporações e RET Construções da Faixa Urbano 1, com limite de renda familiar elevado para R$ 2.850,00;
+- **itens 98 a 100:** Repetro.
+Em paralelo, os itens de PIS/Cofins e de PIS/Cofins-Importação recebem **dezembro de 2026 como período final** de preenchimento, acompanhando a extinção das contribuições.
+O ponto de atenção é a transição. A empresa beneficiária do Reidi, por exemplo, informará a suspensão de PIS/Cofins até a competência de dezembro de 2026 (entrega em 20/02/2027) e, no mês seguinte, a suspensão da CBS no mesmo item (entrega em 20/03/2027). Os sistemas fiscais precisam estar parametrizados para a troca de tributo dentro do mesmo item.
+## Minúcia 3: entidades isentas também declaram
+Os itens 189 e 199 tratam das isenções de IRPJ e CSLL de entidades de previdência complementar e de instituições sem fins lucrativos. Associações, fundações e entidades fechadas de previdência que nunca se preocuparam com a Dirbi devem conferir se estão alcançadas a partir de janeiro de 2027.
+## Minúcia 4: ajustes em itens antigos
+O novo anexo não só acrescenta itens. Ele também altera os existentes:
+- **item 7** (desoneração da folha) passa a indicar a CPRB;
+- **item 34** (inovação com universidades e ICTs) passa a incluir a CSLL;
+- **item 166** recebe nova denominação (Incentivo ao Esporte);
+- **item 169** (depreciação acelerada) tem período final em dezembro de 2027.
+## Minúcia 5: a multa é calculada sobre a receita bruta, e não sobre o benefício
+A Dirbi foi instituída pela Lei nº 14.973/2024, cujo art. 45 prevê multas que merecem atenção. Pela entrega em atraso, a multa é calculada sobre a **receita bruta** da empresa, por mês ou fração de atraso:
+|Receita bruta do período|Multa por mês ou fração|
+|Até R$ 1 milhão|0,5%|
+|De R$ 1 milhão a R$ 10 milhões|1%|
+|Acima de R$ 10 milhões|1,5%|
+A multa por atraso é limitada a 30% do valor dos benefícios fiscais. Para informações omitidas, inexatas ou incorretas, a multa é de 3% sobre o valor omitido ou incorreto, com valor mínimo fixado na lei.
+> Minúcia: o limite de 30% do benefício protege contra o pior cenário, mas não impede que a multa seja relevante. A Dirbi entregue com atraso de poucos meses por uma empresa de grande receita pode consumir parte significativa do benefício do período.
+## Minúcia 6: a Dirbi é a base do controle de benefícios
+A Dirbi não é uma declaração isolada. As informações alimentam o acompanhamento da Receita sobre os benefícios fiscais, num contexto de redução e controle desses incentivos e de exigência de habilitação prévia, tema que já tratamos aqui ao comentar a IN RFB nº 2.352/2026. Inconsistência entre Dirbi, ECF e EFD tende a ser cruzada e pode gerar intimação.
+## Checklist para janeiro de 2027
+1. Liste todos os benefícios de IRPJ, CSLL, IRRF, IPI e Imposto de Importação usados pela empresa e confira o número do item no novo anexo.
+2. Verifique os benefícios de PIS/Cofins: último preenchimento na competência de dezembro de 2026.
+3. Para Reidi, Reporto, RET e Repetro, prepare a troca para a CBS a partir de janeiro de 2027.
+4. Defina como apurar mensalmente deduções que hoje são calculadas só no ajuste anual.
+5. Programe a primeira entrega com os novos itens para **20/03/2027**.
+6. Entidades isentas: confirmem se passam a ter obrigação de declarar.
+## Conclusão
+A IN RFB nº 2.353/2026 completa a transformação da Dirbi em um **inventário mensal de todos os benefícios federais**, agora incluindo a CBS. Quem usa incentivos de IRPJ e CSLL e nunca entregou a declaração deve começar o mapeamento agora, porque a multa considera a receita bruta, e não o tamanho do benefício.
+*Fontes: Ministério da Fazenda, notícia de 18/12/2026 ("Receita Federal amplia lista de benefícios tributários da Dirbi"); IN RFB nº 2.353/2026; IN RFB nº 2.198/2024; Lei nº 14.973/2024, art. 45. A lista de itens foi conferida em análises especializadas do anexo e deve ser validada no texto oficial antes do preenchimento.*

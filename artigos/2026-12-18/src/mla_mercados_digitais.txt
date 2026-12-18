@@ -1,0 +1,48 @@
+# Lei dos mercados digitais: o que muda para a empresa que vende, anuncia e depende de plataformas
+@Manassés Lopes Advogados | Empresarial, Concorrencial e Contratos | 18 de dezembro de 2026
+O Congresso Nacional aprovou, em 16/12/2026, o **Projeto de Lei nº 4.675/2025**, conhecido como "PL dos mercados digitais". O texto foi elaborado pelo Ministério da Fazenda, passou pela Câmara em 3 de dezembro, foi aprovado pelo Senado e agora segue para **sanção presidencial**.
+A lei não cria tributo nem se dirige à pequena ou média empresa. Ela dá ao **Cade** ferramentas para impor regras específicas às grandes plataformas digitais. Mas quem sente o efeito no dia a dia são os lojistas de marketplace, os restaurantes em aplicativos de entrega, os desenvolvedores de aplicativos e os anunciantes. Para eles, a lei abre um **novo caminho para reclamar** de condições abusivas.
+## O projeto em uma tabela
+|Ponto|O que o projeto prevê|
+|Quem pode ser alvo|Grupos econômicos designados pelo Cade como de "relevância sistêmica" em mercados digitais|
+|Porte mínimo (texto original)|Faturamento bruto anual acima de R$ 50 bilhões no mundo ou de R$ 5 bilhões no Brasil|
+|Quem decide|Tribunal do Cade, após processo instaurado por uma nova Superintendência de Mercados Digitais|
+|Como decide|Caso a caso, com contraditório, participação pública e proporcionalidade|
+|Duração da designação|Até dez anos, renovável|
+|Próximo passo|Sanção presidencial e estruturação da superintendência no Cade|
+A Câmara aprovou um substitutivo que, segundo a Agência Câmara, **ampliou as exigências** para o Cade designar uma plataforma como de relevância sistêmica. Os detalhes finais devem ser conferidos no texto sancionado.
+## Por que isso interessa à sua empresa
+A lei de defesa da concorrência atual (Lei nº 12.529/2011) atua depois do problema: o Cade investiga uma conduta, o processo leva anos e a punição chega quando o mercado já mudou. O novo modelo é **preventivo**. Depois de designar a plataforma, o Cade pode fixar, de antemão, o que ela deve fazer e o que não pode fazer.
+Segundo a versão do projeto divulgada pela Câmara, as obrigações possíveis incluem:
+- divulgar critérios de ranqueamento de buscas e a estrutura de preços;
+- avisar com antecedência sobre mudanças nos termos de uso, com período de adaptação;
+- dar a usuários empresariais acesso a dados e ferramentas de desempenho;
+- oferecer portabilidade de dados e interoperabilidade com terceiros;
+- manter canais de reclamação e solução de disputas e tratar produtos de forma não discriminatória.
+E entre as condutas que podem ser proibidas estão o **autofavorecimento** (a plataforma privilegiar o próprio produto no resultado de busca), a **venda casada** e o impedimento de que o vendedor ofereça seus produtos **diretamente ao consumidor final**.
+> Se o Cade impuser essas obrigações a uma plataforma, o lojista, o restaurante ou o desenvolvedor que é prejudicado passa a ter uma regra objetiva para invocar, e não apenas a discussão genérica sobre abuso de posição dominante.
+## Três situações práticas
+### 1. O lojista que perde posição no marketplace
+A loja vende bem, até que o marketplace lança marca própria e os produtos do lojista caem nas buscas. Hoje, a discussão é difícil: os critérios de ranqueamento são opacos. Se a plataforma for designada e o Cade exigir transparência e proibir o autofavorecimento, o lojista ganha base para pedir explicações e documentar o prejuízo.
+### 2. O restaurante e a cláusula de exclusividade
+Contratos de aplicativos de entrega já foram alvo do Cade por cláusulas de exclusividade. O novo regime permite tratar o tema de forma geral, para todos os usuários da plataforma designada, e não apenas em um processo específico.
+### 3. A empresa que muda os termos de uso de um dia para o outro
+Comissão reajustada, regra de frete alterada, conta suspensa sem aviso. A exigência de aviso prévio e período de adaptação, se imposta, dá ao usuário empresarial tempo para reagir e um parâmetro para questionar a mudança.
+## O que fazer agora
+A lei ainda depende de sanção, e as obrigações só valerão depois que o Cade designar cada plataforma e fixar seus deveres. Isso leva tempo. Mesmo assim, a empresa que depende de plataformas pode se preparar:
+1. **Mapeie a dependência.** Quanto do seu faturamento passa por cada plataforma? Quais contratos são de adesão e quais foram negociados?
+2. **Guarde a prova.** Registre mudanças unilaterais de termos, quedas abruptas de visibilidade, suspensões de conta e reajustes de comissão, com datas e comunicações. Essa documentação será a base de qualquer reclamação futura ao Cade ou de uma ação de reparação.
+3. **Revise as cláusulas que mais pesam.** Exclusividade, paridade de preços (a plataforma exige que você não venda mais barato em outro canal), foro e arbitragem no exterior, e suspensão de conta sem contraditório.
+4. **Acompanhe a regulamentação.** As audiências públicas do Cade serão abertas a qualquer interessado. Associações setoriais e empresas podem contribuir para definir as obrigações de cada plataforma.
+5. **Se a sua empresa também é plataforma**, avalie o porte do grupo econômico. Os limites de faturamento são apurados por grupo, e uma operação societária com um grupo maior pode mudar o enquadramento.
+## Perguntas frequentes
+### A lei se aplica à minha empresa?
+Diretamente, só se o seu grupo econômico atingir os limites de porte e for designado pelo Cade. Indiretamente, se a sua empresa vende, anuncia ou distribui por meio de grandes plataformas.
+### Posso pedir indenização com base na nova lei?
+A lei não substitui as ações de reparação já possíveis pelo Código Civil e pela Lei nº 12.529/2011. Mas o descumprimento de uma obrigação imposta pelo Cade tende a facilitar a prova da conduta ilícita.
+### Quando as regras começam a valer?
+Depois da sanção, da publicação e da estruturação da superintendência no Cade. As obrigações dependem de processo administrativo para cada plataforma.
+## Conclusão
+A lei dos mercados digitais muda o ponto de partida: a plataforma de grande porte passa a ter deveres definidos com antecedência. Para o empresário que vende ou anuncia nesses ambientes, o momento é de **organizar a documentação e revisar contratos**, porque a regra nova só ajuda quem consegue provar o prejuízo.
+A equipe do **Manassés Lopes Advogados** acompanha a sanção e a regulamentação da lei e está à disposição para revisar contratos com plataformas e avaliar medidas em casos concretos.
+*Fontes: Ministério da Fazenda, notícia de 18/12/2026 ("Congresso Nacional aprova projeto de lei que fortalece a concorrência nos mercados digitais"); Agência Câmara de Notícias; PL nº 4.675/2025. As obrigações listadas constam da versão do projeto divulgada pela Câmara e devem ser conferidas no texto sancionado.*
